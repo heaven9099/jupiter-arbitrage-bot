@@ -19,7 +19,7 @@ Step up your game with real yield.
 
 ### Contact to Developer
 
-For support and further inquiries, please connect via Telegram: 📞 [vvizardev](https://t.me/vvizardev)
+For support and further inquiries, please connect via Telegram: 📞 [heaven9099](https://t.me/@heaven9099)
 
 ---
 
